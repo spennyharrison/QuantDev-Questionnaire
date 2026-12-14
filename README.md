@@ -1,4 +1,4 @@
-### 2021 Cincinnati Reds Quantitative Developer Trainee Questionnaire
+### Quantitative Developer Trainee Questionnaire
 ---
 1. **Please use the data provided to complete this task.  Please be sure to include any code produced in your final response document.**
     - Create a single page pitcher summary report or dashboard that can be produced for any PITCHER_ID.
